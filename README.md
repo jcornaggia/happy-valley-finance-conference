@@ -57,11 +57,11 @@ Settings → Pages → Custom domain, and commit a `CNAME` file containing the d
 
 ## Photo credits
 
-Photographs are from Wikimedia Commons:
+Photographs are from Wikimedia Commons, licensed CC BY-SA 4.0:
 
-- Hero (campus & Mount Nittany from the HUB) — **JohnDziak**, CC BY-SA 4.0
-- Campus walkway — **Goonsnick**, CC BY-SA 4.0
-- Mount Nittany at dusk — **Goonsnick**, CC0 (public domain)
+- Hero — Happy Valley ridge vista (Mount Nittany area) — **Famartin**
+- Nittany Lion Shrine (divider band) — **Famartin**
+- Campus walkway (Travel) — **Goonsnick**
 
 Attribution is in the site footer. If you replace these with official Penn State
 photography, you can remove that credits line.

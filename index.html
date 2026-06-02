@@ -80,14 +80,14 @@
   /* ---------- Hero ---------- */
   .hero{position:relative; background:radial-gradient(1200px 480px at 70% -10%, #134a8a 0%, var(--navy) 55%); color:#fff; overflow:hidden;}
   .hero .wrap{position:relative; z-index:2; padding:84px 24px 150px;}
-  .hero .eyebrow{color:#7fd0f5;}
+  .hero .eyebrow{color:#9bdcf8; text-shadow:0 1px 12px rgba(0,12,30,.55);}
   .hero h1{
     color:#fff; font-size:clamp(2.5rem,6vw,4.4rem); letter-spacing:-.01em;
-    margin:14px 0 0; max-width:14ch;
+    margin:14px 0 0; max-width:14ch; text-shadow:0 2px 24px rgba(0,12,30,.5);
   }
-  .hero .lede{font-size:1.18rem; color:#d6e4f5; max-width:54ch; margin:20px 0 0;}
+  .hero .lede{font-size:1.18rem; color:#eef4fd; max-width:54ch; margin:20px 0 0; text-shadow:0 1px 16px rgba(0,12,30,.55);}
   .meta-row{display:flex; flex-wrap:wrap; gap:14px 30px; margin:30px 0 0;}
-  .meta-row .item{display:flex; align-items:center; gap:10px; color:#eaf2fc; font-weight:500;}
+  .meta-row .item{display:flex; align-items:center; gap:10px; color:#f3f8ff; font-weight:500; text-shadow:0 1px 12px rgba(0,12,30,.6);}
   .meta-row svg{flex:0 0 auto; opacity:.9;}
   .hero-actions{display:flex; flex-wrap:wrap; gap:14px; margin:34px 0 0;}
   .btn{
@@ -211,18 +211,16 @@
   /* ---------- Photos ---------- */
   .hero-bg{
     position:absolute; inset:0; z-index:0; transform:scale(1.02);
-    background:url('assets/hub-lawn-nittany.jpg') center 42%/cover no-repeat;
-    background-color:var(--navy);
+    background:url('assets/happy-valley-vista.jpg') center 50%/cover no-repeat;
+    background-color:#0a2a52;
   }
   .hero::after{
     content:''; position:absolute; inset:0; z-index:1; pointer-events:none;
-    background:
-      linear-gradient(180deg, rgba(0,22,52,.72) 0%, rgba(0,24,58,.55) 42%, rgba(0,18,44,.93) 100%),
-      radial-gradient(900px 440px at 78% -5%, rgba(19,74,138,.40), transparent 70%);
+    background:linear-gradient(180deg, rgba(0,20,48,.60) 0%, rgba(0,24,56,.32) 34%, rgba(4,32,70,.24) 60%, rgba(0,18,44,.60) 100%);
   }
   .photo-band{
     position:relative; min-height:330px; display:flex; align-items:flex-end;
-    background:var(--img) center 52%/cover no-repeat; background-color:var(--navy);
+    background:var(--img) center 45%/cover no-repeat; background-color:var(--navy);
   }
   .photo-band::after{
     content:''; position:absolute; inset:0;
@@ -370,11 +368,11 @@
 </section>
 
 <!-- ============ PHOTO BAND ============ -->
-<div class="photo-band" style="--img:url('assets/mount-nittany-hero.jpg')" role="img" aria-label="Mount Nittany at dusk, seen from State College, Pennsylvania">
+<div class="photo-band" style="--img:url('assets/nittany-lion-shrine.jpg')" role="img" aria-label="The Nittany Lion Shrine at Penn State University Park">
   <div class="wrap">
     <span class="cap">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 20 6-12 5 8 3-5 4 9z"/><path d="M3 20h18"/></svg>
-      Mount Nittany at dusk · State College, Pennsylvania
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      The Nittany Lion Shrine · Penn State University Park
     </span>
   </div>
 </div>
@@ -577,7 +575,7 @@
       </div>
     </div>
     <div class="credits">
-      Photos via <a href="https://commons.wikimedia.org/wiki/Category:Pennsylvania_State_University" target="_blank" rel="noopener">Wikimedia Commons</a> — hero (campus &amp; Mount Nittany) by JohnDziak and campus walkway by Goonsnick, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Mount Nittany at dusk by Goonsnick, released under <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>. Not affiliated with or endorsed by these photographers.
+      Photos via <a href="https://commons.wikimedia.org/wiki/Category:Pennsylvania_State_University" target="_blank" rel="noopener">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> — Happy Valley vista and Nittany Lion Shrine by Famartin; campus walkway by Goonsnick. Not affiliated with or endorsed by these photographers.
     </div>
     <div class="copy">© 2026 The Pennsylvania State University · Smeal College of Business. Conference dates and details subject to change.</div>
   </div>
