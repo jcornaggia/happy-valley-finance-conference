@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Valley Finance Conference — Penn State Smeal</title>
+<title>Happy Valley Finance Conference · Penn State Smeal</title>
 <meta name="description" content="The Happy Valley Finance Conference, hosted by the Department of Finance at the Penn State Smeal College of Business. August 12–14, 2026, State College, Pennsylvania.">
 
 <!-- Open Graph / social preview -->
@@ -62,8 +62,8 @@
     display:grid; place-items:center; font-family:var(--serif); font-weight:700;
     color:#fff; font-size:1rem; box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);
   }
-  .brand b{font-family:var(--serif); font-weight:600; font-size:1.02rem; letter-spacing:.01em; color:#fff;}
-  .brand span{display:block; font-size:.7rem; color:#9fb8d8; font-weight:500; letter-spacing:.02em;}
+  .brand-logo{height:30px; width:auto; display:block;}
+  .brand-name{font-family:var(--serif); font-weight:600; font-size:1rem; color:#fff; line-height:1.12; border-left:1px solid rgba(255,255,255,.28); padding-left:12px; max-width:20ch;}
   nav.links{display:flex; gap:6px; align-items:center;}
   nav.links a{
     color:#cdddf0; font-size:.9rem; font-weight:500; padding:8px 12px;
@@ -258,6 +258,18 @@
   .credits{color:#7e9ec5; font-size:.82rem; margin-top:14px; line-height:1.55; max-width:70ch;}
   .credits a{color:#a9c4e4;}
 
+  /* ---------- Logo & placeholder ---------- */
+  .footer-logo{height:42px; width:auto; display:block;}
+  .photo-placeholder{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+    background:linear-gradient(135deg,#eef3f9,#e0e9f5); border:2px dashed #b6c5dc; box-shadow:none;
+    color:var(--muted); text-align:center; padding:24px;
+  }
+  .photo-placeholder svg{color:var(--blue); opacity:.75;}
+  .photo-placeholder strong{font-family:var(--serif); color:var(--navy); font-size:1.25rem;}
+  .photo-placeholder code{background:#fff; border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:.85em; color:var(--blue);}
+  @media (max-width:600px){ .brand-name{display:none;} }
+
   /* ---------- Responsive ---------- */
   @media (max-width:860px){
     .menu-btn{display:block;}
@@ -285,8 +297,8 @@
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="#top" aria-label="Happy Valley Finance Conference home">
-      <span class="mark">HV</span>
-      <span><b>Happy Valley Finance Conference</b><span>Penn State · Smeal College of Business</span></span>
+      <img class="brand-logo" src="assets/smeal-logo.png" alt="Penn State Smeal College of Business">
+      <span class="brand-name">Happy Valley Finance Conference</span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="links" id="navLinks">
@@ -295,7 +307,7 @@
       <a href="#cfp">Call for Papers</a>
       <a href="#program">Program</a>
       <a href="#travel">Travel</a>
-      <a href="#organizers">Organizers</a>
+      <a href="#hosts">Host</a>
       <a href="#contact" class="cta">Contact</a>
     </nav>
   </div>
@@ -307,7 +319,7 @@
   <div class="wrap">
     <p class="eyebrow">Penn State Smeal College of Business · Department of Finance</p>
     <h1>Happy Valley Finance Conference</h1>
-    <p class="lede">A selective research conference bringing together leading scholars for in-depth discussion of new work across all areas of finance — in the heart of Happy Valley.</p>
+    <p class="lede">A selective research conference bringing together leading scholars for in-depth discussion of new work across all areas of finance, in the heart of Happy Valley.</p>
 
     <div class="meta-row">
       <div class="item">
@@ -347,9 +359,9 @@
       <p class="eyebrow">About the conference</p>
       <div class="rule"></div>
       <div class="prose" style="margin-top:18px;">
-        <p>The Department of Finance at the Penn State <strong>Smeal College of Business</strong> is pleased to host the Happy Valley Finance Conference in State College, Pennsylvania. The conference brings together a small group of leading researchers for two days of focused presentations, discussion, and collaboration.</p>
+        <p>The Department of Finance at the Penn State Smeal College of Business is pleased to host the Happy Valley Finance Conference in State College, Pennsylvania. The conference brings together a small group of leading researchers for two days of focused presentations, discussion, and collaboration.</p>
         <p>The program is deliberately selective and highly interactive. Each accepted paper is paired with a leading expert in the field as discussant, and ample time is reserved for in-depth conversation about the papers and the ideas behind them.</p>
-        <p>Beyond the academic sessions, participants are invited to a welcome reception, a conference dinner, and optional excursions showcasing the outdoor and recreational character of Happy Valley — one of the most scenic college towns in the country.</p>
+        <p>Beyond the academic sessions, participants are invited to a welcome reception, a conference dinner, and optional excursions showcasing the outdoor and recreational character of Happy Valley, one of the most scenic college towns in the country.</p>
       </div>
     </div>
 
@@ -359,7 +371,6 @@
         <li><span class="k">Dates</span><span class="v">August 12–14, 2026</span></li>
         <li><span class="k">Location</span><span class="v">State College, PA · Penn State University Park</span></li>
         <li><span class="k">Host</span><span class="v">Smeal College of Business, Dept. of Finance</span></li>
-        <li><span class="k">Format</span><span class="v">Selective; every paper has a discussant</span></li>
         <li><span class="k">Scope</span><span class="v">All areas of finance</span></li>
         <li><span class="k">Costs</span><span class="v">Food &amp; lodging covered for presenters and discussants</span></li>
       </ul>
@@ -430,7 +441,7 @@
     <div class="section-head">
       <p class="eyebrow">Call for papers</p>
       <h2>Call for papers <span class="status-pill">Submissions closed</span></h2>
-      <p>The 2026 call welcomed completed papers and advanced work in all areas of finance, in a format built around in-depth discussion of papers and ideas. <strong>Submissions are now closed</strong> and the program is being finalized — the full schedule will be posted in the program section below.</p>
+      <p>The 2026 call welcomed completed papers and advanced work in all areas of finance, in a format built around in-depth discussion of papers and ideas. <strong>Submissions are now closed</strong> and the program is being finalized. The full schedule will be posted in the program section below.</p>
     </div>
 
     <ul class="feature-list">
@@ -465,7 +476,7 @@
     <div class="section-head">
       <p class="eyebrow">Program</p>
       <h2>Conference program</h2>
-      <p>The full program — including the schedule of papers, presenters, and discussants — will be posted here closer to the conference.</p>
+      <p>The full program, including the schedule of papers, presenters, and discussants, will be posted here closer to the conference.</p>
     </div>
     <div class="facts" style="max-width:640px; box-shadow:none;">
       <h3 style="display:flex; align-items:center; gap:10px;">
@@ -483,10 +494,14 @@
     <div class="section-head">
       <p class="eyebrow">Venue &amp; travel</p>
       <h2>Getting to Happy Valley</h2>
-      <p>The conference takes place at the Smeal College of Business on Penn State's University Park campus in State College, Pennsylvania — known affectionately as Happy Valley.</p>
+      <p>The conference takes place at the Smeal College of Business on Penn State's University Park campus in State College, Pennsylvania, known affectionately as Happy Valley.</p>
     </div>
 
-    <img class="section-photo" src="assets/penn-state-campus.jpg" alt="A tree-lined walkway on Penn State's University Park campus, with campus buildings and the surrounding hills in the distance" loading="lazy">
+    <div class="section-photo photo-placeholder" role="img" aria-label="Schreyer House — photo placeholder">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-6h6v6"/></svg>
+      <strong>Schreyer House</strong>
+      <span>Drop a licensed photo in at <code>assets/schreyer-house.jpg</code> to replace this.</span>
+    </div>
 
     <div class="travel-grid">
       <div class="card">
@@ -514,27 +529,27 @@
   </div>
 </section>
 
-<!-- ============ ORGANIZERS ============ -->
-<section id="organizers" class="alt">
+<!-- ============ HOSTS ============ -->
+<section id="hosts" class="alt">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Organizing committee</p>
-      <h2>Hosts &amp; organizers</h2>
-      <p>The Happy Valley Finance Conference is organized by faculty in the Department of Finance at the Penn State Smeal College of Business.</p>
+      <p class="eyebrow">Host</p>
+      <h2>Hosted by Penn State Smeal</h2>
+      <p>The Happy Valley Finance Conference is hosted and organized by the faculty of the Department of Finance at the Penn State Smeal College of Business.</p>
     </div>
 
     <div class="org-grid">
       <div class="person">
-        <div class="avatar">PS</div>
-        <h3>Organizing Committee</h3>
-        <p>Department of Finance<br>Smeal College of Business</p>
-        <p style="margin-top:12px;"><span class="placeholder">Add committee member names</span></p>
+        <div class="avatar">DF</div>
+        <h3>Department of Finance</h3>
+        <p>Smeal College of Business</p>
+        <p style="margin-top:12px;"><a href="https://www.smeal.psu.edu/finance" target="_blank" rel="noopener">Visit the department ↗</a></p>
       </div>
       <div class="person">
         <div class="avatar">SM</div>
         <h3>Smeal College of Business</h3>
         <p>The Pennsylvania State University<br>University Park, PA</p>
-        <p style="margin-top:12px;"><a href="https://www.smeal.psu.edu/finance" target="_blank" rel="noopener">Department of Finance ↗</a></p>
+        <p style="margin-top:12px;"><a href="https://www.smeal.psu.edu" target="_blank" rel="noopener">smeal.psu.edu ↗</a></p>
       </div>
     </div>
   </div>
@@ -546,7 +561,7 @@
     <div class="contact-box">
       <p class="eyebrow" style="color:#7fd0f5;">Contact</p>
       <h2>Questions about the conference?</h2>
-      <p>For submissions, program questions, and logistics, reach the organizing committee by email. We're happy to help.</p>
+      <p>For submissions, program questions, and logistics, reach us by email. We're happy to help.</p>
       <a class="email" href="mailto:psufinconf@psu.edu">psufinconf@psu.edu</a>
     </div>
   </div>
@@ -559,9 +574,7 @@
       <div>
         <div class="hosted-by">
           <span class="lbl">Hosted by</span>
-          <!-- SWAP: replace the line below with the official Smeal mark, e.g.
-               <img src="assets/smeal-logo.png" alt="Penn State Smeal College of Business" height="42"> -->
-          <span class="psu-lockup"><b>PennState</b> Smeal College of Business</span>
+          <img class="footer-logo" src="assets/smeal-logo.png" alt="Penn State Smeal College of Business">
         </div>
         <b>Happy Valley Finance Conference</b>
         Department of Finance · Smeal College of Business<br>
@@ -575,7 +588,7 @@
       </div>
     </div>
     <div class="credits">
-      Photos via <a href="https://commons.wikimedia.org/wiki/Category:Pennsylvania_State_University" target="_blank" rel="noopener">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> — Happy Valley vista and Nittany Lion Shrine by Famartin; campus walkway by Goonsnick. Not affiliated with or endorsed by these photographers.
+      Photos via <a href="https://commons.wikimedia.org/wiki/Category:Pennsylvania_State_University" target="_blank" rel="noopener">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Happy Valley vista and Nittany Lion Shrine by Famartin. Not affiliated with or endorsed by these photographers.
     </div>
     <div class="copy">© 2026 The Pennsylvania State University · Smeal College of Business. Conference dates and details subject to change.</div>
   </div>

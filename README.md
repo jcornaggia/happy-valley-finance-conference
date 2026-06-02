@@ -1,34 +1,46 @@
-# Happy Valley Finance Conference — Website
+# Happy Valley Finance Conference: Website
 
 A single-page website for the **Happy Valley Finance Conference**, hosted by the
 Department of Finance at the Penn State Smeal College of Business.
 **August 12–14, 2026 · State College, PA.**
 
-The whole site is one self-contained file — `index.html` — with all styles embedded,
-plus an `assets/` folder of photos. No build step, no dependencies.
+The whole site is one self-contained file, `index.html`, with all styles embedded,
+plus an `assets/` folder of images. No build step, no dependencies.
 
 ## Editing the content
 
 Open `index.html` in any text editor. It's plain HTML, organized by section with
 clear comments (`<!-- ============ HERO ============ -->`, etc.):
 
-- **Dates / location** — in the hero and the "At a glance" card near the top.
-- **Organizing committee** — the "Hosts & organizers" section. Replace the
-  `Add committee member names` placeholder with the real names/titles.
-- **Program** — currently a "coming soon" placeholder; drop the schedule in when ready.
-- **Contact email** — `psufinconf@psu.edu` (find & replace to change it everywhere).
-- **Submissions status** — the "Call for papers" section is marked *Submissions closed*.
+- **Dates / location:** in the hero and the "At a glance" card near the top.
+- **Host:** the "Hosted by Penn State Smeal" section, which links to the Department
+  of Finance and the Smeal College.
+- **Program:** currently a "coming soon" placeholder; drop the schedule in when ready.
+- **Contact email:** `psufinconf@psu.edu` (find & replace to change it everywhere).
+- **Submissions status:** the "Call for papers" section is marked *Submissions closed*.
 
-## Swapping in the official Smeal logo
+## Logos
 
-In the footer there's a text placeholder lockup ("PennState Smeal College of Business").
-Search `index.html` for `SWAP:` — a comment shows how to replace it with the official
-mark:
+The official Smeal lockup is already in place in the header and footer, using the
+reversed (white) version for the navy background:
 
-    <img src="assets/smeal-logo.png" alt="Penn State Smeal College of Business" height="42">
+- `assets/smeal-logo.png`: reversed/white lockup (used on dark backgrounds)
+- `assets/smeal-logo-color.png`: full-color lockup (for light backgrounds)
 
-Drop the approved logo file into `assets/` and swap that one line. Use the official
-Smeal / Penn State asset per University brand guidelines.
+These came from the Smeal logo resources. Use official Penn State / Smeal marks per
+University brand guidelines.
+
+## The Schreyer House photo
+
+The "Venue & Travel" section has a labeled placeholder for a Schreyer House photo.
+No freely-licensed photo of it was available online, so to use one, drop an image you
+have the rights to into `assets/schreyer-house.jpg`, then replace the placeholder
+`<div class="section-photo photo-placeholder">...</div>` in the Travel section with:
+
+    <img class="section-photo" src="assets/schreyer-house.jpg" alt="Schreyer House, Penn State">
+
+A licensed campus walkway photo (`assets/penn-state-campus.jpg`) is also included if
+you prefer to use that instead.
 
 ## Preview locally
 
@@ -40,7 +52,7 @@ then open <http://localhost:8744>. (Or simply double-click `index.html`.)
 
 ## Publish to GitHub Pages
 
-1. Create a new repository on github.com — e.g. `happy-valley-finance-conference`.
+1. Create a new repository on github.com, e.g. `happy-valley-finance-conference`.
 2. Push this folder to it:
 
        git remote add origin https://github.com/<you>/happy-valley-finance-conference.git
@@ -55,13 +67,13 @@ then open <http://localhost:8744>. (Or simply double-click `index.html`.)
 For a custom domain (e.g. `happyvalleyfinanceconference.com`): add it under
 Settings → Pages → Custom domain, and commit a `CNAME` file containing the domain.
 
-## Photo credits
+## Image credits
 
-Photographs are from Wikimedia Commons, licensed CC BY-SA 4.0:
+Bundled photographs are from Wikimedia Commons, licensed CC BY-SA 4.0:
 
-- Hero — Happy Valley ridge vista (Mount Nittany area) — **Famartin**
-- Nittany Lion Shrine (divider band) — **Famartin**
-- Campus walkway (Travel) — **Goonsnick**
+- Hero, Happy Valley ridge vista (Mount Nittany area): **Famartin**
+- Nittany Lion Shrine (divider band): **Famartin**
+- Campus walkway (optional fallback): **Goonsnick**
 
-Attribution is in the site footer. If you replace these with official Penn State
-photography, you can remove that credits line.
+Displayed-photo attribution is in the site footer. The Smeal logos are Penn State /
+Smeal trademarks, used here for the department's own conference.
