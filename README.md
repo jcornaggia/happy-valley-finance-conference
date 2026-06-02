@@ -69,7 +69,7 @@ Settings → Pages → Custom domain, and commit a `CNAME` file containing the d
 Bundled images:
 
 - Hero, Happy Valley sunrise vista: licensed via **Shutterstock** (image ID 205187788; standard license)
-- The Corner, downtown State College (divider band): public domain (Wikimedia Commons)
+- The Corner / downtown State College (divider band): licensed via **Shutterstock** (image ID 2660766931; standard license)
 - Old Main vintage postcard (Venue & Travel): Tichnor Brothers Collection, **Boston Public Library** (no known copyright restrictions)
 - Penn's Cave (Venue & Travel): **Ruhrfisch**, CC BY-SA 3.0 (Wikimedia Commons)
 - Campus walkway (optional fallback, not currently shown): **Goonsnick**, CC BY-SA 4.0 (Wikimedia Commons)
