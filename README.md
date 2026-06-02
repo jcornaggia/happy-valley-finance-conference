@@ -32,16 +32,11 @@ University brand guidelines.
 
 ## The Venue & Travel photo
 
-The "Venue & Travel" section shows a labeled placeholder for a Lake Perez photo (the
-lake at Penn State's Stone Valley Recreation Area). No freely-licensed photo of Lake
-Perez was available online, so to use one, drop an image you have the rights to into
-`assets/lake-perez.jpg`, then replace the placeholder
-`<div class="section-photo photo-placeholder">...</div>` in the Travel section with:
-
-    <img class="section-photo" src="assets/lake-perez.jpg" alt="Lake Perez at Stone Valley, Penn State">
-
-A licensed campus walkway photo (`assets/penn-state-campus.jpg`) is also included if
-you prefer to use that instead.
+The "Venue & Travel" section uses a licensed campus-walkway photo
+(`assets/penn-state-campus.jpg`, by Goonsnick, CC BY-SA 4.0). To swap in a different
+image (for example a Lake Perez or Schreyer House photo you have the rights to), drop
+it into `assets/` and point the `<img class="section-photo" ...>` tag in the Travel
+section of `index.html` at the new file.
 
 ## Preview locally
 
