@@ -71,7 +71,7 @@ Bundled images:
 - Hero, Happy Valley ridge vista (Mount Nittany area): **Famartin**, CC BY-SA 4.0 (Wikimedia Commons)
 - Nittany Lion Shrine (divider band): **Famartin**, CC BY-SA 4.0 (Wikimedia Commons)
 - Old Main vintage postcard (Venue & Travel): Tichnor Brothers Collection, **Boston Public Library** (no known copyright restrictions)
-- Penn's Cave (Venue & Travel): **Ruhrfisch**, CC BY-SA 3.0 (Wikimedia Commons)
+- Penn's Cave (Venue & Travel): **Daderot**, public domain (Wikimedia Commons)
 - Campus walkway (optional fallback, not currently shown): **Goonsnick**, CC BY-SA 4.0 (Wikimedia Commons)
 
 Displayed-image attribution is in the site footer. The Smeal logos are Penn State /
