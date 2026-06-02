@@ -30,14 +30,15 @@ reversed (white) version for the navy background:
 These came from the Smeal logo resources. Use official Penn State / Smeal marks per
 University brand guidelines.
 
-## The Schreyer House photo
+## The Venue & Travel photo
 
-The "Venue & Travel" section has a labeled placeholder for a Schreyer House photo.
-No freely-licensed photo of it was available online, so to use one, drop an image you
-have the rights to into `assets/schreyer-house.jpg`, then replace the placeholder
+The "Venue & Travel" section shows a labeled placeholder for a Lake Perez photo (the
+lake at Penn State's Stone Valley Recreation Area). No freely-licensed photo of Lake
+Perez was available online, so to use one, drop an image you have the rights to into
+`assets/lake-perez.jpg`, then replace the placeholder
 `<div class="section-photo photo-placeholder">...</div>` in the Travel section with:
 
-    <img class="section-photo" src="assets/schreyer-house.jpg" alt="Schreyer House, Penn State">
+    <img class="section-photo" src="assets/lake-perez.jpg" alt="Lake Perez at Stone Valley, Penn State">
 
 A licensed campus walkway photo (`assets/penn-state-campus.jpg`) is also included if
 you prefer to use that instead.
