@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valley Finance Conference — Penn State Smeal</title>
+<meta name="description" content="The Happy Valley Finance Conference, hosted by the Department of Finance at the Penn State Smeal College of Business. August 12–14, 2026, State College, Pennsylvania.">
+
+<!-- Open Graph / social preview -->
+<meta property="og:title" content="Happy Valley Finance Conference">
+<meta property="og:description" content="A selective research conference hosted by Penn State Smeal's Department of Finance. August 12–14, 2026 · State College, PA.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --navy:#001E44;        /* Penn State Nittany Navy */
+    --blue:#1E407C;        /* Penn State Beaver Blue   */
+    --sky:#009CDE;         /* Penn State sky accent    */
+    --ice:#eef3f9;
+    --paper:#ffffff;
+    --ink:#16233a;
+    --muted:#5a6b85;
+    --line:#e3e9f2;
+    --gold:#c8a35b;        /* warm accent for rules    */
+    --maxw:1120px;
+    --serif:'Source Serif 4', Georgia, 'Times New Roman', serif;
+    --sans:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --shadow:0 18px 50px -24px rgba(0,30,68,.45);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth; scroll-padding-top:78px;}
+  body{
+    margin:0; font-family:var(--sans); color:var(--ink);
+    background:var(--paper); line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:var(--serif); font-weight:600; line-height:1.15; color:var(--navy); margin:0;}
+  a{color:var(--blue); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  img{max-width:100%;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  .eyebrow{
+    font-family:var(--sans); font-weight:600; letter-spacing:.14em;
+    text-transform:uppercase; font-size:.74rem; color:var(--sky);
+  }
+
+  /* ---------- Header / nav ---------- */
+  header.nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(0,30,68,.92); backdrop-filter:saturate(140%) blur(8px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; height:64px;}
+  .brand{display:flex; align-items:center; gap:12px; color:#fff;}
+  .brand .mark{
+    width:34px; height:34px; flex:0 0 auto; border-radius:7px;
+    background:linear-gradient(150deg,var(--sky),var(--blue));
+    display:grid; place-items:center; font-family:var(--serif); font-weight:700;
+    color:#fff; font-size:1rem; box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);
+  }
+  .brand b{font-family:var(--serif); font-weight:600; font-size:1.02rem; letter-spacing:.01em; color:#fff;}
+  .brand span{display:block; font-size:.7rem; color:#9fb8d8; font-weight:500; letter-spacing:.02em;}
+  nav.links{display:flex; gap:6px; align-items:center;}
+  nav.links a{
+    color:#cdddf0; font-size:.9rem; font-weight:500; padding:8px 12px;
+    border-radius:7px;
+  }
+  nav.links a:hover{background:rgba(255,255,255,.08); color:#fff; text-decoration:none;}
+  nav.links a.cta{
+    background:var(--sky); color:#04243d; font-weight:600; margin-left:6px;
+  }
+  nav.links a.cta:hover{background:#34b4ef; color:#04243d;}
+  .menu-btn{display:none; background:none; border:0; cursor:pointer; padding:8px;}
+  .menu-btn span{display:block; width:22px; height:2px; background:#fff; margin:4px 0; transition:.2s;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative; background:radial-gradient(1200px 480px at 70% -10%, #134a8a 0%, var(--navy) 55%); color:#fff; overflow:hidden;}
+  .hero .wrap{position:relative; z-index:2; padding:84px 24px 150px;}
+  .hero .eyebrow{color:#7fd0f5;}
+  .hero h1{
+    color:#fff; font-size:clamp(2.5rem,6vw,4.4rem); letter-spacing:-.01em;
+    margin:14px 0 0; max-width:14ch;
+  }
+  .hero .lede{font-size:1.18rem; color:#d6e4f5; max-width:54ch; margin:20px 0 0;}
+  .meta-row{display:flex; flex-wrap:wrap; gap:14px 30px; margin:30px 0 0;}
+  .meta-row .item{display:flex; align-items:center; gap:10px; color:#eaf2fc; font-weight:500;}
+  .meta-row svg{flex:0 0 auto; opacity:.9;}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:14px; margin:34px 0 0;}
+  .btn{
+    display:inline-flex; align-items:center; gap:9px; cursor:pointer;
+    font-family:var(--sans); font-weight:600; font-size:.96rem;
+    padding:13px 22px; border-radius:9px; border:1px solid transparent; transition:.18s;
+  }
+  .btn-primary{background:var(--sky); color:#04243d;}
+  .btn-primary:hover{background:#39b7f0; text-decoration:none; transform:translateY(-1px);}
+  .btn-ghost{background:rgba(255,255,255,.06); color:#fff; border-color:rgba(255,255,255,.32);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14); text-decoration:none;}
+
+  /* mountain ridge */
+  .ridge{position:absolute; left:0; right:0; bottom:-1px; z-index:3; line-height:0;}
+  .ridge svg{width:100%; height:auto; display:block;}
+
+  /* ---------- Sections ---------- */
+  section{padding:78px 0;}
+  section.alt{background:var(--ice);}
+  .section-head{max-width:62ch; margin-bottom:36px;}
+  .section-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem); margin-top:8px;}
+  .section-head p{color:var(--muted); font-size:1.08rem; margin:14px 0 0;}
+  .rule{width:54px; height:3px; background:var(--gold); border-radius:2px; margin-top:4px;}
+
+  .lead-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:48px; align-items:start;}
+  .prose p{margin:0 0 16px; font-size:1.06rem; color:#2c3a52;}
+  .prose p:last-child{margin-bottom:0;}
+
+  .facts{
+    background:var(--paper); border:1px solid var(--line); border-radius:14px;
+    padding:24px 26px; box-shadow:var(--shadow);
+  }
+  .facts h3{font-size:1.05rem;}
+  .facts ul{list-style:none; margin:14px 0 0; padding:0;}
+  .facts li{display:flex; gap:12px; padding:12px 0; border-top:1px solid var(--line); font-size:.97rem;}
+  .facts li:first-of-type{border-top:0;}
+  .facts li .k{color:var(--muted); flex:0 0 96px; font-weight:500;}
+  .facts li .v{color:var(--ink); font-weight:500;}
+
+  /* schedule / dates cards */
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .card{
+    background:var(--paper); border:1px solid var(--line); border-radius:14px;
+    padding:26px 24px; position:relative; transition:.18s;
+  }
+  section.alt .card{box-shadow:0 10px 30px -22px rgba(0,30,68,.4);}
+  .card:hover{transform:translateY(-3px); border-color:#c9d6ea;}
+  .card .day{font-family:var(--serif); font-weight:700; color:var(--blue); font-size:.95rem;}
+  .card h3{font-size:1.18rem; margin:8px 0 8px;}
+  .card p{margin:0; color:var(--muted); font-size:.97rem;}
+  .card .tag{
+    position:absolute; top:22px; right:22px; font-size:.72rem; font-weight:600;
+    letter-spacing:.06em; text-transform:uppercase; color:var(--sky);
+  }
+
+  /* timeline (key dates) */
+  .timeline{display:grid; grid-template-columns:repeat(3,1fr); gap:0; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--paper);}
+  .tl{padding:28px 26px; border-right:1px solid var(--line);}
+  .tl:last-child{border-right:0;}
+  .tl .date{font-family:var(--serif); font-size:1.5rem; font-weight:700; color:var(--navy);}
+  .tl .lbl{color:var(--muted); margin-top:6px; font-size:.96rem;}
+  .tl.is-soon{background:linear-gradient(180deg,#f4f9ff,#fff);}
+
+  /* CFP feature list */
+  .feature-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:18px 36px;}
+  .feature-list li{display:flex; gap:14px; align-items:flex-start;}
+  .feature-list .ic{
+    flex:0 0 auto; width:34px; height:34px; border-radius:9px; background:var(--ice);
+    color:var(--blue); display:grid; place-items:center; margin-top:2px;
+  }
+  .feature-list strong{display:block; color:var(--navy); font-family:var(--serif); font-size:1.05rem;}
+  .feature-list span{color:var(--muted); font-size:.96rem;}
+
+  .callout{
+    margin-top:36px; background:var(--navy); color:#fff; border-radius:16px;
+    padding:34px 36px; display:flex; flex-wrap:wrap; align-items:center;
+    justify-content:space-between; gap:24px;
+  }
+  .callout h3{color:#fff; font-size:1.4rem;}
+  .callout p{margin:8px 0 0; color:#c7d8ef; max-width:52ch;}
+
+  /* travel grid */
+  .travel-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .travel-grid .card h3{font-size:1.1rem; display:flex; align-items:center; gap:10px;}
+
+  /* organizers */
+  .org-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:22px;}
+  .person{background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:24px; text-align:left;}
+  .person .avatar{
+    width:52px; height:52px; border-radius:50%; background:linear-gradient(150deg,var(--sky),var(--blue));
+    color:#fff; display:grid; place-items:center; font-family:var(--serif); font-weight:700; font-size:1.2rem; margin-bottom:14px;
+  }
+  .person h3{font-size:1.1rem;}
+  .person p{margin:4px 0 0; color:var(--muted); font-size:.92rem;}
+
+  .placeholder{
+    border:1px dashed #b9c7dd; background:#f7faff; color:var(--muted);
+    border-radius:10px; padding:4px 10px; font-size:.82rem; font-weight:600; display:inline-block;
+  }
+
+  /* contact */
+  .contact-box{
+    background:linear-gradient(150deg,var(--navy),#0b2c57); color:#fff;
+    border-radius:18px; padding:48px; text-align:center;
+  }
+  .contact-box h2{color:#fff;}
+  .contact-box p{color:#c7d8ef; max-width:52ch; margin:14px auto 26px;}
+  .contact-box a.email{
+    font-family:var(--serif); font-size:1.5rem; font-weight:700; color:#fff;
+    border-bottom:2px solid var(--sky); padding-bottom:2px;
+  }
+  .contact-box a.email:hover{text-decoration:none; color:#bfe6fb;}
+
+  /* footer */
+  footer{background:var(--navy); color:#9fb8d8; padding:46px 0 38px; font-size:.92rem;}
+  footer .f-inner{display:flex; flex-wrap:wrap; justify-content:space-between; gap:24px; align-items:flex-start;}
+  footer b{color:#fff; font-family:var(--serif); font-size:1.05rem; display:block; margin-bottom:6px;}
+  footer .f-links a{color:#bcd0ea; margin-left:18px;}
+  footer .copy{border-top:1px solid rgba(255,255,255,.1); margin-top:30px; padding-top:20px; color:#80a0c6;}
+
+  /* ---------- Photos ---------- */
+  .hero-bg{
+    position:absolute; inset:0; z-index:0; transform:scale(1.02);
+    background:url('assets/hub-lawn-nittany.jpg') center 42%/cover no-repeat;
+    background-color:var(--navy);
+  }
+  .hero::after{
+    content:''; position:absolute; inset:0; z-index:1; pointer-events:none;
+    background:
+      linear-gradient(180deg, rgba(0,22,52,.72) 0%, rgba(0,24,58,.55) 42%, rgba(0,18,44,.93) 100%),
+      radial-gradient(900px 440px at 78% -5%, rgba(19,74,138,.40), transparent 70%);
+  }
+  .photo-band{
+    position:relative; min-height:330px; display:flex; align-items:flex-end;
+    background:var(--img) center 52%/cover no-repeat; background-color:var(--navy);
+  }
+  .photo-band::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(0,20,48,.12), rgba(0,18,44,.66));
+  }
+  .photo-band .wrap{position:relative; z-index:2; padding:30px 24px; width:100%;}
+  .photo-band .cap{
+    color:#fff; font-family:var(--serif); font-size:1.06rem; font-weight:600;
+    text-shadow:0 2px 14px rgba(0,0,0,.55); display:inline-flex; align-items:center; gap:10px;
+  }
+  .section-photo{
+    width:100%; height:300px; object-fit:cover; border-radius:14px;
+    margin-bottom:36px; box-shadow:var(--shadow); display:block;
+  }
+  .status-pill{
+    display:inline-flex; align-items:center; gap:8px; vertical-align:middle;
+    background:#fbeceb; color:#9b2c2c; border:1px solid #f2cbc8;
+    font-family:var(--sans); font-weight:600; font-size:.78rem; letter-spacing:.02em;
+    padding:5px 12px; border-radius:999px; margin-left:14px; white-space:nowrap;
+  }
+  .status-pill::before{content:''; width:8px; height:8px; border-radius:50%; background:#c0392b;}
+  .notice{
+    margin-top:34px; background:var(--ice); border:1px solid var(--line);
+    border-left:4px solid var(--blue); border-radius:12px; padding:24px 26px; max-width:760px;
+  }
+  .notice h3{font-size:1.12rem;}
+  .notice p{margin:8px 0 0; color:#2c3a52;}
+  .notice p:last-child{margin-bottom:0;}
+  .hosted-by{display:flex; align-items:center; gap:14px; margin-bottom:10px;}
+  .hosted-by .lbl{color:#9fb8d8; font-size:.82rem; letter-spacing:.04em; text-transform:uppercase; font-weight:600;}
+  /* SWAP: replace .psu-lockup span below with the official Smeal mark, e.g.
+     <img src="assets/smeal-logo.png" alt="Penn State Smeal College of Business" height="42"> */
+  .psu-lockup{color:#fff; font-family:var(--sans); font-weight:500; font-size:1.06rem; display:inline-flex; align-items:baseline; gap:7px;}
+  .psu-lockup b{font-weight:800; letter-spacing:-.015em;}
+  .credits{color:#7e9ec5; font-size:.82rem; margin-top:14px; line-height:1.55; max-width:70ch;}
+  .credits a{color:#a9c4e4;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .menu-btn{display:block;}
+    nav.links{
+      position:absolute; top:64px; left:0; right:0; flex-direction:column; align-items:stretch;
+      background:var(--navy); padding:12px; gap:2px; display:none;
+      border-bottom:1px solid rgba(255,255,255,.1);
+    }
+    nav.links.open{display:flex;}
+    nav.links a{padding:12px 14px;}
+    nav.links a.cta{margin:6px 0 0; text-align:center;}
+    .lead-grid{grid-template-columns:1fr; gap:30px;}
+    .cards,.travel-grid{grid-template-columns:1fr;}
+    .timeline{grid-template-columns:1fr;}
+    .tl{border-right:0; border-bottom:1px solid var(--line);}
+    .tl:last-child{border-bottom:0;}
+    .feature-list{grid-template-columns:1fr;}
+    .contact-box{padding:34px 22px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Happy Valley Finance Conference home">
+      <span class="mark">HV</span>
+      <span><b>Happy Valley Finance Conference</b><span>Penn State · Smeal College of Business</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#dates">Key Dates</a>
+      <a href="#cfp">Call for Papers</a>
+      <a href="#program">Program</a>
+      <a href="#travel">Travel</a>
+      <a href="#organizers">Organizers</a>
+      <a href="#contact" class="cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Penn State Smeal College of Business · Department of Finance</p>
+    <h1>Happy Valley Finance Conference</h1>
+    <p class="lede">A selective research conference bringing together leading scholars for in-depth discussion of new work across all areas of finance — in the heart of Happy Valley.</p>
+
+    <div class="meta-row">
+      <div class="item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>August 12–14, 2026</span>
+      </div>
+      <div class="item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>State College, Pennsylvania</span>
+      </div>
+      <div class="item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+        <span>All areas of finance</span>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <a href="#cfp" class="btn btn-primary">Call for Papers
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#about" class="btn btn-ghost">About the conference</a>
+    </div>
+  </div>
+
+  <!-- white wave divider into the page -->
+  <div class="ridge" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#ffffff" d="M0,90 L0,48 C240,86 480,86 720,58 C960,30 1200,30 1440,52 L1440,90 Z"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap lead-grid">
+    <div>
+      <p class="eyebrow">About the conference</p>
+      <div class="rule"></div>
+      <div class="prose" style="margin-top:18px;">
+        <p>The Department of Finance at the Penn State <strong>Smeal College of Business</strong> is pleased to host the Happy Valley Finance Conference in State College, Pennsylvania. The conference brings together a small group of leading researchers for two days of focused presentations, discussion, and collaboration.</p>
+        <p>The program is deliberately selective and highly interactive. Each accepted paper is paired with a leading expert in the field as discussant, and ample time is reserved for in-depth conversation about the papers and the ideas behind them.</p>
+        <p>Beyond the academic sessions, participants are invited to a welcome reception, a conference dinner, and optional excursions showcasing the outdoor and recreational character of Happy Valley — one of the most scenic college towns in the country.</p>
+      </div>
+    </div>
+
+    <aside class="facts">
+      <h3>At a glance</h3>
+      <ul>
+        <li><span class="k">Dates</span><span class="v">August 12–14, 2026</span></li>
+        <li><span class="k">Location</span><span class="v">State College, PA · Penn State University Park</span></li>
+        <li><span class="k">Host</span><span class="v">Smeal College of Business, Dept. of Finance</span></li>
+        <li><span class="k">Format</span><span class="v">Selective; every paper has a discussant</span></li>
+        <li><span class="k">Scope</span><span class="v">All areas of finance</span></li>
+        <li><span class="k">Costs</span><span class="v">Food &amp; lodging covered for presenters and discussants</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ PHOTO BAND ============ -->
+<div class="photo-band" style="--img:url('assets/mount-nittany-hero.jpg')" role="img" aria-label="Mount Nittany at dusk, seen from State College, Pennsylvania">
+  <div class="wrap">
+    <span class="cap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 20 6-12 5 8 3-5 4 9z"/><path d="M3 20h18"/></svg>
+      Mount Nittany at dusk · State College, Pennsylvania
+    </span>
+  </div>
+</div>
+
+<!-- ============ KEY DATES ============ -->
+<section id="dates" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Schedule</p>
+      <h2>Key dates &amp; format</h2>
+      <p>Three days in Happy Valley, anchored by two days of paper sessions at the Smeal College of Business.</p>
+    </div>
+
+    <div class="timeline" style="margin-bottom:30px;">
+      <div class="tl">
+        <div class="date">Mar 31, 2026</div>
+        <div class="lbl">Paper submission deadline</div>
+      </div>
+      <div class="tl">
+        <div class="date">Spring 2026</div>
+        <div class="lbl">Program decisions announced</div>
+      </div>
+      <div class="tl is-soon">
+        <div class="date">Aug 12–14, 2026</div>
+        <div class="lbl">Conference in State College, PA</div>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Day 1</span>
+        <div class="day">Wednesday · Aug 12</div>
+        <h3>Welcome reception</h3>
+        <p>An evening reception to open the conference and welcome participants to Happy Valley.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Days 2–3</span>
+        <div class="day">Thursday &amp; Friday · Aug 13–14</div>
+        <h3>Academic sessions</h3>
+        <p>Paper presentations and discussions at the Smeal College of Business, with time built in for conversation.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Day 3</span>
+        <div class="day">Friday · Aug 14</div>
+        <h3>Conference dinner</h3>
+        <p>A closing dinner, plus optional excursions highlighting the area's outdoor and recreational activities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CALL FOR PAPERS ============ -->
+<section id="cfp">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Call for papers</p>
+      <h2>Call for papers <span class="status-pill">Submissions closed</span></h2>
+      <p>The 2026 call welcomed completed papers and advanced work in all areas of finance, in a format built around in-depth discussion of papers and ideas. <strong>Submissions are now closed</strong> and the program is being finalized — the full schedule will be posted in the program section below.</p>
+    </div>
+
+    <ul class="feature-list">
+      <li>
+        <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+        <div><strong>All areas of finance</strong><span>Empirical, theoretical, and policy-oriented work across every subfield of finance.</span></div>
+      </li>
+      <li>
+        <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+        <div><strong>A discussant for every paper</strong><span>Each accepted paper is paired with a leading expert in the field who provides a prepared discussion.</span></div>
+      </li>
+      <li>
+        <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <div><strong>Built for discussion</strong><span>A small program with generous time for questions, conversation, and feedback on the ideas.</span></div>
+      </li>
+      <li>
+        <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4"/><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg></span>
+        <div><strong>Food &amp; lodging covered</strong><span>The conference covers food and lodging for all presenters and discussants.</span></div>
+      </li>
+    </ul>
+
+    <div class="notice">
+      <h3>Submissions are closed</h3>
+      <p>The submission deadline (March 31, 2026) has passed, and papers are no longer being accepted for the 2026 conference. The program is being finalized and will be posted below. For any questions, contact the organizers at <a href="mailto:psufinconf@psu.edu">psufinconf@psu.edu</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAM ============ -->
+<section id="program" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Program</p>
+      <h2>Conference program</h2>
+      <p>The full program — including the schedule of papers, presenters, and discussants — will be posted here closer to the conference.</p>
+    </div>
+    <div class="facts" style="max-width:640px; box-shadow:none;">
+      <h3 style="display:flex; align-items:center; gap:10px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Program coming soon
+      </h3>
+      <p style="color:var(--muted); margin:12px 0 0;">Accepted papers are selected following the March submission deadline. Check back in early summer 2026 for the detailed two-day schedule. Questions in the meantime? <a href="#contact">Get in touch.</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAVEL ============ -->
+<section id="travel">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Venue &amp; travel</p>
+      <h2>Getting to Happy Valley</h2>
+      <p>The conference takes place at the Smeal College of Business on Penn State's University Park campus in State College, Pennsylvania — known affectionately as Happy Valley.</p>
+    </div>
+
+    <img class="section-photo" src="assets/penn-state-campus.jpg" alt="A tree-lined walkway on Penn State's University Park campus, with campus buildings and the surrounding hills in the distance" loading="lazy">
+
+    <div class="travel-grid">
+      <div class="card">
+        <h3>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+          By air
+        </h3>
+        <p>University Park Airport (SCE) is about 10 minutes from campus, with connections through major hubs. Pittsburgh, Harrisburg, and Philadelphia are also within driving distance.</p>
+      </div>
+      <div class="card">
+        <h3>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M3 10h18M7 20h2m6 0h2M6 16v4m12-4v4"/></svg>
+          Getting around
+        </h3>
+        <p>State College is compact and walkable, with the conference venue, hotels, and downtown all close together. Lodging details and a hotel block will be shared with participants.</p>
+      </div>
+      <div class="card">
+        <h3>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 20 6-12 5 8 3-5 4 9z"/><path d="M3 20h18"/></svg>
+          The area
+        </h3>
+        <p>Set among the ridges of central Pennsylvania, Happy Valley offers hiking, state parks, and scenic drives. Optional excursions during the conference highlight the region's outdoors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORGANIZERS ============ -->
+<section id="organizers" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Organizing committee</p>
+      <h2>Hosts &amp; organizers</h2>
+      <p>The Happy Valley Finance Conference is organized by faculty in the Department of Finance at the Penn State Smeal College of Business.</p>
+    </div>
+
+    <div class="org-grid">
+      <div class="person">
+        <div class="avatar">PS</div>
+        <h3>Organizing Committee</h3>
+        <p>Department of Finance<br>Smeal College of Business</p>
+        <p style="margin-top:12px;"><span class="placeholder">Add committee member names</span></p>
+      </div>
+      <div class="person">
+        <div class="avatar">SM</div>
+        <h3>Smeal College of Business</h3>
+        <p>The Pennsylvania State University<br>University Park, PA</p>
+        <p style="margin-top:12px;"><a href="https://www.smeal.psu.edu/finance" target="_blank" rel="noopener">Department of Finance ↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <p class="eyebrow" style="color:#7fd0f5;">Contact</p>
+      <h2>Questions about the conference?</h2>
+      <p>For submissions, program questions, and logistics, reach the organizing committee by email. We're happy to help.</p>
+      <a class="email" href="mailto:psufinconf@psu.edu">psufinconf@psu.edu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="f-inner">
+      <div>
+        <div class="hosted-by">
+          <span class="lbl">Hosted by</span>
+          <!-- SWAP: replace the line below with the official Smeal mark, e.g.
+               <img src="assets/smeal-logo.png" alt="Penn State Smeal College of Business" height="42"> -->
+          <span class="psu-lockup"><b>PennState</b> Smeal College of Business</span>
+        </div>
+        <b>Happy Valley Finance Conference</b>
+        Department of Finance · Smeal College of Business<br>
+        The Pennsylvania State University · State College, PA
+      </div>
+      <div class="f-links">
+        <a href="#about">About</a>
+        <a href="#cfp">Call for Papers</a>
+        <a href="#travel">Travel</a>
+        <a href="mailto:psufinconf@psu.edu">Email</a>
+      </div>
+    </div>
+    <div class="credits">
+      Photos via <a href="https://commons.wikimedia.org/wiki/Category:Pennsylvania_State_University" target="_blank" rel="noopener">Wikimedia Commons</a> — hero (campus &amp; Mount Nittany) by JohnDziak and campus walkway by Goonsnick, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; Mount Nittany at dusk by Goonsnick, released under <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>. Not affiliated with or endorsed by these photographers.
+    </div>
+    <div class="copy">© 2026 The Pennsylvania State University · Smeal College of Business. Conference dates and details subject to change.</div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  var btn = document.getElementById('menuBtn');
+  var links = document.getElementById('navLinks');
+  btn.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  // Close menu after tapping a link (mobile)
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); });
+  });
+</script>
+</body>
+</html>
