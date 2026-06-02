@@ -30,13 +30,14 @@ reversed (white) version for the navy background:
 These came from the Smeal logo resources. Use official Penn State / Smeal marks per
 University brand guidelines.
 
-## The Venue & Travel photo
+## The Venue & Travel image
 
-The "Venue & Travel" section uses a licensed campus-walkway photo
-(`assets/penn-state-campus.jpg`, by Goonsnick, CC BY-SA 4.0). To swap in a different
-image (for example a Lake Perez or Schreyer House photo you have the rights to), drop
-it into `assets/` and point the `<img class="section-photo" ...>` tag in the Travel
-section of `index.html` at the new file.
+The "Venue & Travel" section shows a public-domain vintage Old Main postcard
+(`assets/old-main-postcard.jpg`, Boston Public Library, no known copyright
+restrictions). To swap in a different image (e.g. a Lake Perez or campus photo you have
+the rights to), drop it into `assets/` and update the `<figure class="postcard">` block
+in the Travel section of `index.html`. A licensed campus-walkway photo
+(`assets/penn-state-campus.jpg`) remains in `assets/` as an alternative.
 
 ## Preview locally
 
@@ -65,11 +66,12 @@ Settings → Pages → Custom domain, and commit a `CNAME` file containing the d
 
 ## Image credits
 
-Bundled photographs are from Wikimedia Commons, licensed CC BY-SA 4.0:
+Bundled images:
 
-- Hero, Happy Valley ridge vista (Mount Nittany area): **Famartin**
-- Nittany Lion Shrine (divider band): **Famartin**
-- Campus walkway (optional fallback): **Goonsnick**
+- Hero, Happy Valley ridge vista (Mount Nittany area): **Famartin**, CC BY-SA 4.0 (Wikimedia Commons)
+- Nittany Lion Shrine (divider band): **Famartin**, CC BY-SA 4.0 (Wikimedia Commons)
+- Old Main vintage postcard (Venue & Travel): Tichnor Brothers Collection, **Boston Public Library** (no known copyright restrictions)
+- Campus walkway (optional fallback, not currently shown): **Goonsnick**, CC BY-SA 4.0 (Wikimedia Commons)
 
-Displayed-photo attribution is in the site footer. The Smeal logos are Penn State /
+Displayed-image attribution is in the site footer. The Smeal logos are Penn State /
 Smeal trademarks, used here for the department's own conference.
