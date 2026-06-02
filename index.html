@@ -210,7 +210,7 @@
   /* ---------- Photos ---------- */
   .hero-bg{
     position:absolute; inset:0; z-index:0; transform:scale(1.02);
-    background:url('assets/mount-nittany-hero.jpg') center 50%/cover no-repeat;
+    background:url('assets/mount-nittany-hero.jpg') 72% 50%/cover no-repeat;
     background-color:#0a2a52;
   }
   .hero::after{
@@ -259,6 +259,7 @@
 
   /* ---------- Logo & placeholder ---------- */
   .footer-logo{height:42px; width:auto; display:block;}
+  .hero-logo{display:block; width:auto; max-width:330px; height:auto; margin:0 0 22px; filter:drop-shadow(0 2px 16px rgba(0,12,30,.45));}
   .photo-placeholder{
     display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
     background:linear-gradient(135deg,#eef3f9,#e0e9f5); border:2px dashed #b6c5dc; box-shadow:none;
@@ -267,7 +268,7 @@
   .photo-placeholder svg{color:var(--blue); opacity:.75;}
   .photo-placeholder strong{font-family:var(--serif); color:var(--navy); font-size:1.25rem;}
   .photo-placeholder code{background:#fff; border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:.85em; color:var(--blue);}
-  @media (max-width:600px){ .brand-name{display:none;} }
+  @media (max-width:600px){ .brand-name{display:none;} .hero-logo{max-width:250px;} }
 
   /* ---------- Vintage postcard ---------- */
   .postcard{margin:0 0 36px; text-align:center;}
@@ -328,6 +329,7 @@
 <section class="hero" id="top">
   <div class="hero-bg" aria-hidden="true"></div>
   <div class="wrap">
+    <img class="hero-logo" src="assets/hvfc-logo-white.svg" alt="">
     <p class="eyebrow">Penn State Smeal College of Business · Department of Finance</p>
     <h1>Happy Valley Finance Conference</h1>
     <p class="lede">A selective research conference bringing together leading scholars for in-depth discussion of new work across all areas of finance, in the heart of Happy Valley.</p>
