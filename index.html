@@ -13,22 +13,21 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
   :root{
     --navy:#001E44;        /* Penn State Nittany Navy */
     --blue:#1E407C;        /* Penn State Beaver Blue   */
-    --sky:#009CDE;         /* Penn State sky accent    */
+    --sky:#96BEE6;         /* Pugh Blue (light accent) */
     --ice:#eef3f9;
     --paper:#ffffff;
     --ink:#16233a;
     --muted:#5a6b85;
     --line:#e3e9f2;
-    --gold:#c8a35b;        /* warm accent for rules    */
     --maxw:1120px;
-    --serif:'Source Serif 4', Georgia, 'Times New Roman', serif;
-    --sans:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --serif:'Roboto Slab', Georgia, serif;
+    --sans:'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --shadow:0 18px 50px -24px rgba(0,30,68,.45);
   }
 
@@ -45,7 +44,7 @@
   .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
   .eyebrow{
     font-family:var(--sans); font-weight:600; letter-spacing:.14em;
-    text-transform:uppercase; font-size:.74rem; color:var(--sky);
+    text-transform:uppercase; font-size:.74rem; color:var(--blue);
   }
 
   /* ---------- Header / nav ---------- */
@@ -71,16 +70,16 @@
   }
   nav.links a:hover{background:rgba(255,255,255,.08); color:#fff; text-decoration:none;}
   nav.links a.cta{
-    background:var(--sky); color:#04243d; font-weight:600; margin-left:6px;
+    background:var(--sky); color:var(--navy); font-weight:600; margin-left:6px;
   }
-  nav.links a.cta:hover{background:#34b4ef; color:#04243d;}
+  nav.links a.cta:hover{background:#7fb0e2; color:var(--navy);}
   .menu-btn{display:none; background:none; border:0; cursor:pointer; padding:8px;}
   .menu-btn span{display:block; width:22px; height:2px; background:#fff; margin:4px 0; transition:.2s;}
 
   /* ---------- Hero ---------- */
   .hero{position:relative; background:radial-gradient(1200px 480px at 70% -10%, #134a8a 0%, var(--navy) 55%); color:#fff; overflow:hidden;}
   .hero .wrap{position:relative; z-index:2; padding:84px 24px 150px;}
-  .hero .eyebrow{color:#9bdcf8; text-shadow:0 1px 12px rgba(0,12,30,.55);}
+  .hero .eyebrow{color:var(--sky); text-shadow:0 1px 12px rgba(0,12,30,.55);}
   .hero h1{
     color:#fff; font-size:clamp(2.5rem,6vw,4.4rem); letter-spacing:-.01em;
     margin:14px 0 0; max-width:14ch; text-shadow:0 2px 24px rgba(0,12,30,.5);
@@ -95,8 +94,8 @@
     font-family:var(--sans); font-weight:600; font-size:.96rem;
     padding:13px 22px; border-radius:9px; border:1px solid transparent; transition:.18s;
   }
-  .btn-primary{background:var(--sky); color:#04243d;}
-  .btn-primary:hover{background:#39b7f0; text-decoration:none; transform:translateY(-1px);}
+  .btn-primary{background:var(--sky); color:var(--navy);}
+  .btn-primary:hover{background:#7fb0e2; text-decoration:none; transform:translateY(-1px);}
   .btn-ghost{background:rgba(255,255,255,.06); color:#fff; border-color:rgba(255,255,255,.32);}
   .btn-ghost:hover{background:rgba(255,255,255,.14); text-decoration:none;}
 
@@ -110,7 +109,7 @@
   .section-head{max-width:62ch; margin-bottom:36px;}
   .section-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem); margin-top:8px;}
   .section-head p{color:var(--muted); font-size:1.08rem; margin:14px 0 0;}
-  .rule{width:54px; height:3px; background:var(--gold); border-radius:2px; margin-top:4px;}
+  .rule{width:54px; height:3px; background:var(--blue); border-radius:2px; margin-top:4px;}
 
   .lead-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:48px; align-items:start;}
   .prose p{margin:0 0 16px; font-size:1.06rem; color:#2c3a52;}
@@ -140,7 +139,7 @@
   .card p{margin:0; color:var(--muted); font-size:.97rem;}
   .card .tag{
     position:absolute; top:22px; right:22px; font-size:.72rem; font-weight:600;
-    letter-spacing:.06em; text-transform:uppercase; color:var(--sky);
+    letter-spacing:.06em; text-transform:uppercase; color:var(--blue);
   }
 
   /* timeline (key dates) */
@@ -237,11 +236,11 @@
   }
   .status-pill{
     display:inline-flex; align-items:center; gap:8px; vertical-align:middle;
-    background:#fbeceb; color:#9b2c2c; border:1px solid #f2cbc8;
+    background:var(--ice); color:var(--blue); border:1px solid var(--line);
     font-family:var(--sans); font-weight:600; font-size:.78rem; letter-spacing:.02em;
     padding:5px 12px; border-radius:999px; margin-left:14px; white-space:nowrap;
   }
-  .status-pill::before{content:''; width:8px; height:8px; border-radius:50%; background:#c0392b;}
+  .status-pill::before{content:''; width:8px; height:8px; border-radius:50%; background:var(--blue);}
   .notice{
     margin-top:34px; background:var(--ice); border:1px solid var(--line);
     border-left:4px solid var(--blue); border-radius:12px; padding:24px 26px; max-width:760px;
@@ -323,15 +322,15 @@
 
     <div class="meta-row">
       <div class="item">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#96BEE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
         <span>August 12–14, 2026</span>
       </div>
       <div class="item">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#96BEE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
         <span>State College, Pennsylvania</span>
       </div>
       <div class="item">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#96BEE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
         <span>All areas of finance</span>
       </div>
     </div>
@@ -382,7 +381,7 @@
 <div class="photo-band" style="--img:url('assets/nittany-lion-shrine.jpg')" role="img" aria-label="The Nittany Lion Shrine at Penn State University Park">
   <div class="wrap">
     <span class="cap">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7fd0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#96BEE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
       The Nittany Lion Shrine · Penn State University Park
     </span>
   </div>
@@ -540,13 +539,11 @@
 
     <div class="org-grid">
       <div class="person">
-        <div class="avatar">DF</div>
         <h3>Department of Finance</h3>
         <p>Smeal College of Business</p>
         <p style="margin-top:12px;"><a href="https://www.smeal.psu.edu/finance" target="_blank" rel="noopener">Visit the department ↗</a></p>
       </div>
       <div class="person">
-        <div class="avatar">SM</div>
         <h3>Smeal College of Business</h3>
         <p>The Pennsylvania State University<br>University Park, PA</p>
         <p style="margin-top:12px;"><a href="https://www.smeal.psu.edu" target="_blank" rel="noopener">smeal.psu.edu ↗</a></p>
@@ -559,7 +556,7 @@
 <section id="contact">
   <div class="wrap">
     <div class="contact-box">
-      <p class="eyebrow" style="color:#7fd0f5;">Contact</p>
+      <p class="eyebrow" style="color:var(--sky);">Contact</p>
       <h2>Questions about the conference?</h2>
       <p>For submissions, program questions, and logistics, reach us by email. We're happy to help.</p>
       <a class="email" href="mailto:psufinconf@psu.edu">psufinconf@psu.edu</a>
